@@ -1,28 +1,28 @@
 class Glasir < Formula
   desc "Deterministic code intelligence graph for repositories, served over MCP"
   homepage "https://github.com/Attackwave/glasir"
-  version "0.13.3"
+  version "0.13.4"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Attackwave/glasir/releases/download/v0.13.3/glasir-0.13.3-macos-arm64.tar.gz"
-      sha256 "9efcdc89720d2a09e6bdfc23f5a26dcfc94d5e574bb1652885e7d4bd3aaf2698"
+      url "https://github.com/Attackwave/glasir/releases/download/v0.13.4/glasir-0.13.4-macos-arm64.tar.gz"
+      sha256 "41855d6a0bdda7f0490fd8b5a8b683460250d299aa4196c49d8097cb15712562"
     end
     on_intel do
-      url "https://github.com/Attackwave/glasir/releases/download/v0.13.3/glasir-0.13.3-macos-x86_64.tar.gz"
-      sha256 "c3bdedd0b6e26301144906c874c42b3b5aab68176403ee316c63d22412eb6559"
+      url "https://github.com/Attackwave/glasir/releases/download/v0.13.4/glasir-0.13.4-macos-x86_64.tar.gz"
+      sha256 "8c32b4a8038054b3b2634b3e71e93bab2cb6c1bdb0ba4e353fbb7b3b43ec5def"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Attackwave/glasir/releases/download/v0.13.3/glasir-0.13.3-linux-arm64.tar.gz"
-      sha256 "d4244dd2081e1e81c959d7926ce869273c4289ad5a56b23160e08cc2a9a8be31"
+      url "https://github.com/Attackwave/glasir/releases/download/v0.13.4/glasir-0.13.4-linux-arm64.tar.gz"
+      sha256 "23f675bffcec4b43710c6aa6b143d96a1a79bc2eee0b5ff88d7f7d364bf7668d"
     end
     on_intel do
-      url "https://github.com/Attackwave/glasir/releases/download/v0.13.3/glasir-0.13.3-linux-x86_64.tar.gz"
-      sha256 "87ac3e6f6b0bf29be2aade009058382dd83eba3a7c5369b9747c61fad4200401"
+      url "https://github.com/Attackwave/glasir/releases/download/v0.13.4/glasir-0.13.4-linux-x86_64.tar.gz"
+      sha256 "2e36c3604c656b2e3d0c0a73df8f6d9654a56fb98e1c1709ee66586a5de14a69"
     end
   end
 
